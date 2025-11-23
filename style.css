@@ -1,0 +1,30 @@
+/* Custom CSS to ensure product images are consistent */
+.product-image {
+    width: 100%;
+    /* Set a fixed height for consistent card appearance */
+    height: 250px; 
+    object-fit: cover; 
+}
+
+/* Custom shadow/hover effect for product cards */
+.product-card {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.product-card:hover {
+    /* Slightly lift the card on hover */
+    transform: translateY(-5px); 
+    /* Enhance the shadow */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Remove default Bootstrap border radius from cards for a cleaner look */
+.card-img-top {
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+
+/* Optional: Smooth scrolling for better user experience when clicking nav links */
+html {
+    scroll-behavior: smooth;
+}
